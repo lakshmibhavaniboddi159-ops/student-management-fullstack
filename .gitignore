@@ -1,0 +1,17 @@
+# Dependencies (చాలా పెద్ద ఫోల్డర్లు, GitHub కి అవసరం లేదు)
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables (MySQL పాస్‌వర్డ్ మరియు సీక్రెట్ వివరాలు)
+.env
+backend/.env
+frontend/.env
+
+# Build outputs
+dist/
+build/
+
+# Logs and system files
+*.log
+.DS_Store
